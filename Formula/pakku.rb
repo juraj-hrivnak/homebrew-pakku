@@ -1,8 +1,8 @@
 class Pakku < Formula
   desc "Multiplatform modpack manager for Minecraft: Java Edition"
   homepage "https://juraj-hrivnak.github.io/Pakku/"
-  url "https://github.com/juraj-hrivnak/Pakku/releases/download/v1.5.0/Pakku-1.5.0.tar"
-  sha256 "034d4cc2e2c5250320ddd7cc7e6a9c372fb8e5a74d2f3d937c1c489e6c54a3e4"
+  url "https://github.com/juraj-hrivnak/Pakku/releases/download/v1.6.0/Pakku-1.6.0.tar"
+  sha256 "093f74298eb74d41ab4a0d2e02ffef81cb64cdaaee62192428233c890db2a820"
   license "EUPL-1.2"
 
   def install
